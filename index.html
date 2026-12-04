@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>网易云云贝助手 iOS 下载</title>
+  <style>
+    :root { color-scheme: light dark; --red:#e64545; --bg:#f6f7fb; --card:#fff; --text:#1f2430; --muted:#6b7280; --border:#e5e7eb; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#111318; --card:#1a1d24; --text:#f3f4f6; --muted:#9ca3af; --border:#2b2f3a; } }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+    .hero { text-align:center; padding:28px 20px 18px; }
+    .logo { width:76px; height:76px; border-radius:20px; margin:0 auto 16px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:34px; font-weight:800; background:linear-gradient(135deg,#ff5b5b,#c92b39); box-shadow:0 12px 30px rgba(201,43,57,.28); }
+    h1 { font-size:30px; line-height:1.25; margin:0 0 8px; }
+    .sub { color:var(--muted); margin:0; }
+    .badge { display:inline-block; margin-top:12px; padding:3px 10px; border:1px solid var(--border); border-radius:999px; color:var(--muted); font-size:13px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px; margin-top:22px; box-shadow:0 8px 28px rgba(0,0,0,.04); }
+    .btn { display:block; width:100%; text-align:center; text-decoration:none; border:0; border-radius:14px; padding:15px 18px; font-size:17px; font-weight:700; color:#fff; background:var(--red); }
+    .btn:active { transform:translateY(1px); }
+    .note { font-size:13px; color:var(--muted); margin:10px 0 0; text-align:center; word-break:break-all; }
+    .alert { margin-top:16px; padding:13px 15px; border-radius:12px; background:rgba(230,69,69,.08); border:1px solid rgba(230,69,69,.22); color:#c92b39; font-size:14px; }
+    h2 { font-size:20px; margin:0 0 12px; }
+    ol { margin:0; padding-left:22px; }
+    li { margin:8px 0; }
+    code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; background:rgba(127,127,127,.12); padding:2px 5px; border-radius:5px; word-break:break-all; }
+    a { color:var(--red); }
+    .muted { color:var(--muted); font-size:14px; }
+    footer { text-align:center; color:var(--muted); font-size:12px; margin-top:28px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="logo">云</div>
+      <h1>网易云云贝助手</h1>
+      <p class="sub">iOS 版 v3.31 · 用户自签安装</p>
+      <span class="badge">未签名 IPA · 需用 Sideloadly / SideStore 安装</span>
+    </section>
+
+    <section class="card">
+      <a class="btn" href="https://github.com/lgko/netease-yunbei-ios-download/releases/download/v3.31/netease_yunbei_v331_unsigned.ipa">下载 iOS IPA（约 26 MB）</a>
+      <p class="note">SHA256：9bb125ea887620ee191bcce3cc2b814583ea8c064aa6b2c8ff7574ae8a667b0d</p>
+      <div class="alert">这是未签名安装包，不能直接点开安装。请用你自己的 Apple ID 在电脑上签名，免费账号签名有效期 7 天，Sideloadly 可自动续签。</div>
+    </section>
+
+    <section class="card">
+      <h2>推荐安装方式：Sideloadly</h2>
+      <ol>
+        <li>电脑下载安装 <a href="https://sideloadly.io/" target="_blank" rel="noreferrer">Sideloadly</a>（Windows / macOS 均有）。</li>
+        <li>Windows 需要先安装苹果官网网页版 iTunes 和 iCloud（不要 Microsoft Store 版）。</li>
+        <li>iPhone 用数据线连接电脑，手机上点「信任此电脑」。</li>
+        <li>打开 Sideloadly，选择设备，把上面的 IPA 拖进去。</li>
+        <li>输入你自己的 Apple ID 和密码；有两步验证时按提示输入验证码。</li>
+        <li>点 <strong>Start</strong>，等待签名安装完成。</li>
+        <li>iPhone 进入「设置 → 通用 → VPN 与设备管理」，信任开发者证书。</li>
+        <li>若提示开启开发者模式：「设置 → 隐私与安全性 → 开发者模式」，开启并重启。</li>
+      </ol>
+      <p class="muted" style="margin-top:12px">安装后，在 Sideloadly 设置里开启 <strong>Automatic App Refreshing</strong>，保持电脑开机、手机与电脑同一 Wi-Fi，即可在到期前自动续签。</p>
+    </section>
+
+    <section class="card">
+      <h2>没有电脑？用 SideStore</h2>
+      <p class="muted">SideStore 可以在手机上用你自己的 Apple ID 签名并自动刷新，但首次配置需要配对文件，步骤比 Sideloadly 多。可参考 SideStore 官方文档：<a href="https://sidestore.io/" target="_blank" rel="noreferrer">sidestore.io</a></p>
+    </section>
+
+    <section class="card">
+      <h2>常见问题</h2>
+      <p><strong>为什么不能直接安装？</strong><br />苹果要求 App 必须经过签名。没有付费开发者证书时，只能每个用户用自己的免费 Apple ID 自签。</p>
+      <p><strong>7 天后会失效吗？</strong><br />免费 Apple ID 签名有效期 7 天。Sideloadly 的自动续签功能可在电脑开机、同一 Wi-Fi 下自动续签；也可到期后重新连接电脑签名。</p>
+      <p><strong>可以发给很多人直接用链接安装吗？</strong><br />当前免费方案不行。要做一个别人点链接就能装的在线安装页，需要 Apple Developer 付费账号（Ad Hoc / TestFlight）或企业证书。</p>
+    </section>
+
+    <footer>本页面仅用于分发软件安装包。安装即表示你同意自行承担自签 App 的过期与刷新风险。</footer>
+  </main>
+</body>
+</html>
